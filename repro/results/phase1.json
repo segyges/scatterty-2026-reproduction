@@ -1,0 +1,19 @@
+{
+  "table": {
+    "Off": {
+      "No": 10,
+      "Yes": 7
+    },
+    "On": {
+      "No": 6,
+      "Yes": 12
+    }
+  },
+  "chi2_uncorrected": 2.2890866873065003,
+  "p_uncorrected": 0.13028656863334437,
+  "df_uncorrected": 1,
+  "chi2_yates": 1.3771580452356371,
+  "p_yates": 0.24058582935456818,
+  "df_yates": 1,
+  "target_p": 0.2406
+}

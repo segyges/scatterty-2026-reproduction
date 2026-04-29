@@ -1,0 +1,41 @@
+shape: (35, 66)
+columns (66): ['Participant', 'Age', 'Gender', 'Sex', 'Psychiatric_Medication', 'Song', 'Thought_Infra_On', 'Infra_Present', 'Correct_Infra_Present', 'PANAS_After_Listen_Pos', 'PANAS_After_Listen_Neg', 'PANAS_Descript_Pos', 'PANAS_Descript_Neg', 'PANAS_Felt_During_Pos', 'PANAS_Felt_During_Neg', 'PANAS_Interest_After', 'PANAS_Distress_After', 'PANAS_Excited_After', 'PANAS_Upset_After', 'PANAS_Strong_After', 'PANAS_Guilty_After', 'PANAS_Scared_After', 'PANAS_Hostile_After', 'PANAS_Enthus_After', 'PANAS_Proud_After', 'PANAS_Irritable_After', 'PANAS_Alert_After', 'PANAS_Ashamed_After', 'PANAS_Inspired_After', 'PANAS_Nervous_After', 'PANAS_Determined_After', 'PANAS_Attentive_After', 'PANAS_Jittery_After', 'PANAS_Active_After', 'PANAS_Afraid_After', 'PANAS_Descript_Happy', 'PANAS_Descript_Relax', 'PANAS_Descript_Scary', 'PANAS_Descript_Calming', 'PANAS_Descript_Intense', 'PANAS_Descript_Serious', 'PANAS_Descript_Amusing', 'PANAS_Descript_Anxiety_Prov', 'PANAS_Descript_Interesting', 'PANAS_Descript_Suspenseful', 'PANAS_Descript_Funny', 'PANAS_Descript_Boring', 'PANAS_Descript_Silly', 'PANAS_Descript_Sad', 'PANAS_During_Happy', 'PANAS_During_Calm', 'PANAS_During_Relaxed', 'PANAS_During_Bored', 'PANAS_During_Excited', 'PANAS_During_Scared', 'PANAS_During_Sad', 'PANAS_During_Good', 'PANAS_During_Bad', 'PANAS_During_Comfortable', 'PANAS_During_Irritable', 'PANAS_During_Upset', 'Cortisol_Before', 'Cortisol_After', 'Cortisol_Change', 'Optical_Density_Before', 'Optical_Density_After']
+
+n participants: 35
+sex counts:
+Sex
+Female    26
+Male       9
+Name: count, dtype: int64
+age: mean=23.471  sem=1.231  min=18.0  max=36.0  n_with_age=17
+
+cell counts (Song x Infra_Present):
+Infra_Present  Off  On
+Song                  
+Calming          8   9
+Unsettling       9   9
+
+Thought_Infra_On x Infra_Present:
+Infra_Present     Off  On
+Thought_Infra_On         
+No                 10   6
+Yes                 7  12
+
+cortisol_before nulls: 0
+cortisol_after nulls: 0
+cortisol_change nulls: 0
+
+max |After-Before-Change|: 0.010000
+
+PANAS columns missing from CSV: []
+
+PANAS columns with nulls (df adjustment expected for these covariates):
+  (none)
+
+long-format cortisol shape: (70, 6)
+   Participant        Song Infra_Present Thought_Infra_On    Time  Cortisol
+0            1  Unsettling           Off               No  Before    368.54
+1            2     Calming            On               No  Before    782.33
+2            3     Calming            On              Yes  Before   1164.24
+3            4  Unsettling           Off               No  Before   1904.24
+4            5  Unsettling           Off               No  Before    707.69

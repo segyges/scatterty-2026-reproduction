@@ -1,0 +1,34 @@
+{
+  "target": {
+    "W": 192,
+    "p": 0.022,
+    "r_rb": 0.39
+  },
+  "whole_sample": {
+    "n_nonzero_pairs": 35,
+    "max_W": 630.0,
+    "sum_pos_ranks": 438.0,
+    "sum_neg_ranks": 192.0,
+    "scipy_W (min)": 192.0,
+    "scipy_p_two": 0.043826959445141256,
+    "r_rb_(pos-neg)/max": 0.3904761904761905
+  },
+  "infrasound_on_only": {
+    "n_nonzero_pairs": 18,
+    "max_W": 171.0,
+    "sum_pos_ranks": 101.0,
+    "sum_neg_ranks": 70.0,
+    "scipy_W (min)": 70.0,
+    "scipy_p_two": 0.522613525390625,
+    "r_rb_(pos-neg)/max": 0.18128654970760233
+  },
+  "infrasound_off_only": {
+    "n_nonzero_pairs": 17,
+    "max_W": 153.0,
+    "sum_pos_ranks": 121.0,
+    "sum_neg_ranks": 32.0,
+    "scipy_W (min)": 32.0,
+    "scipy_p_two": 0.0347900390625,
+    "r_rb_(pos-neg)/max": 0.5816993464052288
+  }
+}

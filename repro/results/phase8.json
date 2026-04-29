@@ -1,0 +1,52 @@
+[
+  {
+    "label": "Cortisol change",
+    "n": 35,
+    "normal_p_dagostino": 0.009540434815663232,
+    "bartlett_p": 0.0021705419618745286,
+    "levene_p": 0.0869485507564448,
+    "max_abs_studentized_resid": 2.7815788082258606,
+    "max_cooks_d": 0.19862092605202175,
+    "n_flagged_potential_outliers": 4
+  },
+  {
+    "label": "Interest_After",
+    "n": 35,
+    "normal_p_dagostino": 0.4216610987270366,
+    "bartlett_p": NaN,
+    "levene_p": 0.9615563570636657,
+    "max_abs_studentized_resid": 2.1647824358061327,
+    "max_cooks_d": 0.1308827657185629,
+    "n_flagged_potential_outliers": 2
+  },
+  {
+    "label": "Descript_Interesting",
+    "n": 35,
+    "normal_p_dagostino": 0.8339627258257872,
+    "bartlett_p": NaN,
+    "levene_p": 0.20889325784331628,
+    "max_abs_studentized_resid": 2.4608154685672505,
+    "max_cooks_d": 0.16270351328191957,
+    "n_flagged_potential_outliers": 2
+  },
+  {
+    "label": "Descript_Sad",
+    "n": 35,
+    "normal_p_dagostino": 0.575990095428894,
+    "bartlett_p": NaN,
+    "levene_p": 0.09620341498085892,
+    "max_abs_studentized_resid": 2.078867696827868,
+    "max_cooks_d": 0.12198227856394127,
+    "n_flagged_potential_outliers": 2
+  },
+  {
+    "label": "During_Irritable",
+    "n": 35,
+    "normal_p_dagostino": 0.1193227911420958,
+    "bartlett_p": NaN,
+    "levene_p": 0.10938955900458354,
+    "max_abs_studentized_resid": 3.2265581690200187,
+    "max_cooks_d": 0.24957126524390244,
+    "n_flagged_potential_outliers": 1
+  }
+]

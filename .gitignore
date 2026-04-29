@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Regenerable: contents of extracted/ are produced by ./extract_supplement.sh
+# from supplementary file 1.docx. We keep the directory but not its contents.
+extracted/*
+!extracted/.gitkeep
+
+# Editor / OS junk
+.DS_Store
+.idea/
+.vscode/
+
+# Claude Code project-local settings (user-specific permissions)
+.claude/

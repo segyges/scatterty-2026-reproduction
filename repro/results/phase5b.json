@@ -1,0 +1,12 @@
+{
+  "MS_within": 121029.44898080199,
+  "MS_between": 882594.8590605512,
+  "MS_pooled": 501812.15402067645,
+  "M_diff_calm_on_minus_unset_on_change": -245.71555555555557,
+  "d_using_MS_pooled": -0.34686626456442504,
+  "d_using_MS_within": -0.7062966124365605,
+  "paper_d_0.347": "EXACT match using sqrt(MS_pooled)",
+  "paper_d_0.710": "0.706 (rounds to 0.71); using sqrt(MS_within), same contrast",
+  "paper_song_p_0.019": "NOT REPRODUCED in any tested model",
+  "paper_song_eta2_0.084": "matches Time \u00d7 Song interaction partial \u03b7\u00b2 = 0.085"
+}
