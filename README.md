@@ -104,7 +104,15 @@ Numbers match the paper to ≥3 decimal places. Some entries are flagged with a 
 
 The cortisol section has several writing-vs-numbers mismatches that became clear during the reproduction:
 
-- **The Wilcoxon W=192, p=0.022 is on the whole sample**, not "the infrasound-on condition" as the prose says. Restricted to the infrasound-on subset, the test gives p=0.52 (non-significant). Restricted to infrasound-off, p=0.035 (more significant than infrasound-on).
+- **The Wilcoxon W=192, p=0.022 is on the whole sample**, not "the infrasound-on condition" as the prose says. The prose attribution is worse than a writing slip — when the test is split by condition, the pre-post cortisol increase the paper attributes to infrasound-on is actually concentrated in the infrasound-**off** subset:
+
+  | Subset | n | p (two-tailed) | r_rb |
+  |---|---|---|---|
+  | Whole sample | 35 | 0.0438 (one-tailed: **0.0219**) | **0.390** |
+  | Infrasound-on only | 18 | 0.523 (n.s.) | 0.181 |
+  | Infrasound-off only | 17 | **0.0348** | **0.582** |
+
+  The infrasound-on subset alone shows essentially no pre-post change. The whole-sample effect that the paper reports is being carried by the infrasound-off arm, where the rank-biserial effect size is *larger* than in the whole sample. The paper's substantive claim — "cortisol concentrations were higher post than pre-exposure in the infrasound-on condition" — is contradicted by the by-condition breakdown of the very statistic it cites.
 
 - **Both Table 2 post-hoc d values come from the same contrast** — Calming/On vs Unsettling/On on cortisol change — with two different SD denominators (pooled cell variance gives 0.347 exactly; within-subjects MS gives 0.706, which the paper rounds to 0.710). The prose attributes these to two different contrasts ("between-group cortisol changes in the infrasound condition" and "pre-post cortisol changes in both conditions"), neither of which matches the calculation that produces the numbers.
 

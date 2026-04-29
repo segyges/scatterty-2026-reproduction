@@ -1,0 +1,474 @@
+{
+  "n_models_tested": 53,
+  "n_hits": 3,
+  "hits": [
+    {
+      "model": "\u0394Cortisol (After \u2212 Before): Song \u00d7 Infra",
+      "F": 2.8797652771240045,
+      "p": 0.09971912357176778,
+      "eta2": 0.08159104938922092,
+      "partial_eta2": 0.08499956400431305,
+      "n": 35,
+      "flag": "\u2713\u03b7\u00b2"
+    },
+    {
+      "model": "\u0394Cort, cov=Gender_Code: Song \u00d7 Infra + Gender_Code",
+      "F": 2.727290762295116,
+      "p": 0.10907754232361447,
+      "eta2": 0.08036975896665138,
+      "partial_eta2": 0.0833338384806728,
+      "n": 35,
+      "flag": "\u2713\u03b7\u00b2"
+    },
+    {
+      "model": "\u0394Cort, no exclusion: Song \u00d7 Infra",
+      "F": 2.8797652771240045,
+      "p": 0.09971912357176778,
+      "eta2": 0.08159104938922092,
+      "partial_eta2": 0.08499956400431305,
+      "n": 35,
+      "flag": "\u2713\u03b7\u00b2"
+    }
+  ],
+  "all_results": [
+    {
+      "model": "\u0394Cortisol (After \u2212 Before): Song \u00d7 Infra",
+      "F": 2.8797652771240045,
+      "p": 0.09971912357176778,
+      "eta2": 0.08159104938922092,
+      "partial_eta2": 0.08499956400431305,
+      "n": 35,
+      "flag": "\u2713\u03b7\u00b2"
+    },
+    {
+      "model": "Cortisol_After: Song \u00d7 Infra",
+      "F": 2.1530705885969166,
+      "p": 0.15235814430993797,
+      "eta2": 0.05917057952537412,
+      "partial_eta2": 0.06494332351035596,
+      "n": 35,
+      "flag": ""
+    },
+    {
+      "model": "Cortisol_Before: Song \u00d7 Infra",
+      "F": 0.4780110791750858,
+      "p": 0.49447015997439886,
+      "eta2": 0.013999579936982117,
+      "partial_eta2": 0.015185555338066568,
+      "n": 35,
+      "flag": ""
+    },
+    {
+      "model": "log(After) \u2212 log(Before): Song \u00d7 Infra",
+      "F": 1.0272892059142913,
+      "p": 0.318642089756647,
+      "eta2": 0.029369133311463933,
+      "partial_eta2": 0.032075434149593525,
+      "n": 35,
+      "flag": ""
+    },
+    {
+      "model": "log(Cortisol_After): Song \u00d7 Infra",
+      "F": 1.0195998309176697,
+      "p": 0.32043091188502676,
+      "eta2": 0.025764902638876035,
+      "partial_eta2": 0.0318429910524103,
+      "n": 35,
+      "flag": ""
+    },
+    {
+      "model": "After/Before ratio: Song \u00d7 Infra",
+      "F": 2.2117571375392586,
+      "p": 0.1470642315026781,
+      "eta2": 0.06043661705864412,
+      "partial_eta2": 0.06659560734410253,
+      "n": 35,
+      "flag": ""
+    },
+    {
+      "model": "signed-sqrt(\u0394Cortisol): Song \u00d7 Infra",
+      "F": 2.20556176814273,
+      "p": 0.14761273214652978,
+      "eta2": 0.06292535481084947,
+      "partial_eta2": 0.0664214562470898,
+      "n": 35,
+      "flag": ""
+    },
+    {
+      "model": "\u0394Cort, cov=Cortisol_Before: Song \u00d7 Infra + Cortisol_Before",
+      "F": 2.3593825981758543,
+      "p": 0.1350122540827535,
+      "eta2": 0.06744669932163452,
+      "partial_eta2": 0.07291185457626302,
+      "n": 35,
+      "flag": ""
+    },
+    {
+      "model": "After, cov=Cortisol_Before: Song \u00d7 Infra + Cortisol_Before",
+      "F": 2.359382598175683,
+      "p": 0.1350122540827672,
+      "eta2": 0.024950551840634702,
+      "partial_eta2": 0.07291185457625812,
+      "n": 35,
+      "flag": ""
+    },
+    {
+      "model": "\u0394Cort, cov=Age: Song \u00d7 Infra + Age",
+      "F": 0.7107925866299459,
+      "p": 0.4156697713564876,
+      "eta2": 0.04556965894844949,
+      "partial_eta2": 0.055920398494866845,
+      "n": 17,
+      "flag": ""
+    },
+    {
+      "model": "After, cov=Age: Song \u00d7 Infra + Age",
+      "F": 0.6458188224157065,
+      "p": 0.4372414376078059,
+      "eta2": 0.03775648780986123,
+      "partial_eta2": 0.05106975131344932,
+      "n": 17,
+      "flag": ""
+    },
+    {
+      "model": "\u0394Cort, cov=Gender_Code: Song \u00d7 Infra + Gender_Code",
+      "F": 2.727290762295116,
+      "p": 0.10907754232361447,
+      "eta2": 0.08036975896665138,
+      "partial_eta2": 0.0833338384806728,
+      "n": 35,
+      "flag": "\u2713\u03b7\u00b2"
+    },
+    {
+      "model": "After, cov=Gender_Code: Song \u00d7 Infra + Gender_Code",
+      "F": 1.9623460935282513,
+      "p": 0.1715221349501911,
+      "eta2": 0.05622605476798044,
+      "partial_eta2": 0.0613955586297086,
+      "n": 35,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: \u0394Cort, Infra=On only (n=18) by Song",
+      "t": -1.2684751823157108,
+      "p": 0.22620283184512086,
+      "n_calm": 9,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: After, Infra=On only (n=18) by Song",
+      "t": -0.9290370893761699,
+      "p": 0.3753959741725252,
+      "n_calm": 9,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: Before, Infra=On only (n=18) by Song",
+      "t": -0.30960776238724874,
+      "p": 0.7613566252380305,
+      "n_calm": 9,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: \u0394Cort, Infra=Off only by Song",
+      "t": -1.2298165463566497,
+      "p": 0.25027976579284505,
+      "n_calm": 8,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: After, Infra=Off only by Song",
+      "t": -1.1561506882606896,
+      "p": 0.26786221889257555,
+      "n_calm": 8,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: Before, Infra=Off only by Song",
+      "t": -0.6136131939482485,
+      "p": 0.5486876624512848,
+      "n_calm": 8,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: \u0394Cort, Thought_Infra=Yes by Song",
+      "t": -1.5026401251376802,
+      "p": 0.1663845785976401,
+      "n_calm": 10,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: After, Thought_Infra=Yes by Song",
+      "t": -0.7618690912819311,
+      "p": 0.4617408267210278,
+      "n_calm": 10,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: Before, Thought_Infra=Yes by Song",
+      "t": -0.12316852542421859,
+      "p": 0.903547271204359,
+      "n_calm": 10,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: \u0394Cort, Thought_Infra=No by Song",
+      "t": -0.8449811090993884,
+      "p": 0.41372877568846833,
+      "n_calm": 7,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: After, Thought_Infra=No by Song",
+      "t": -1.8592172120110926,
+      "p": 0.08762857505184178,
+      "n_calm": 7,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: Before, Thought_Infra=No by Song",
+      "t": -1.363806301106062,
+      "p": 0.20140173774547449,
+      "n_calm": 7,
+      "n_unset": 9,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: \u0394Cort, Correct_Infra=Correct by Song",
+      "t": -1.0247803517667167,
+      "p": 0.32553135745417305,
+      "n_calm": 11,
+      "n_unset": 11,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: After, Correct_Infra=Correct by Song",
+      "t": -0.9231623514174514,
+      "p": 0.368373198000563,
+      "n_calm": 11,
+      "n_unset": 11,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: Before, Correct_Infra=Correct by Song",
+      "t": -0.3712483124691336,
+      "p": 0.7143680933971226,
+      "n_calm": 11,
+      "n_unset": 11,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: \u0394Cort, Correct_Infra=Incorrect by Song",
+      "t": -1.5371370657721224,
+      "p": 0.1553092429352376,
+      "n_calm": 6,
+      "n_unset": 7,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: After, Correct_Infra=Incorrect by Song",
+      "t": -1.1850330153744777,
+      "p": 0.2748911598481992,
+      "n_calm": 6,
+      "n_unset": 7,
+      "flag": ""
+    },
+    {
+      "model": "Welch t: Before, Correct_Infra=Incorrect by Song",
+      "t": -0.7087136256759654,
+      "p": 0.5016197396469214,
+      "n_calm": 6,
+      "n_unset": 7,
+      "flag": ""
+    },
+    {
+      "model": "Mixed RM ANOVA Song main: no exclusion",
+      "F": 1.462293892602363,
+      "p": 0.2357075658129932,
+      "ng2": 0.03541671260845612,
+      "partial_eta2": 0.04504591996610555,
+      "flag": ""
+    },
+    {
+      "model": "\u0394Cort, no exclusion: Song \u00d7 Infra",
+      "F": 2.8797652771240045,
+      "p": 0.09971912357176778,
+      "eta2": 0.08159104938922092,
+      "partial_eta2": 0.08499956400431305,
+      "n": 35,
+      "flag": "\u2713\u03b7\u00b2"
+    },
+    {
+      "model": "After, no exclusion: Song \u00d7 Infra",
+      "F": 2.1530705885969166,
+      "p": 0.15235814430993797,
+      "eta2": 0.05917057952537412,
+      "partial_eta2": 0.06494332351035596,
+      "n": 35,
+      "flag": ""
+    },
+    {
+      "model": "Mixed RM ANOVA Song main: drop phase-8 flagged (4)",
+      "F": 0.13256670879049776,
+      "p": 0.7186213584594434,
+      "ng2": 0.004021022078070631,
+      "partial_eta2": 0.004885888984013752,
+      "flag": ""
+    },
+    {
+      "model": "\u0394Cort, drop phase-8 flagged (4): Song \u00d7 Infra",
+      "F": 1.3201970151651974,
+      "p": 0.26063397298289315,
+      "eta2": 0.04196565708558744,
+      "partial_eta2": 0.0466168019402635,
+      "n": 31,
+      "flag": ""
+    },
+    {
+      "model": "After, drop phase-8 flagged (4): Song \u00d7 Infra",
+      "F": 0.0006443851835375078,
+      "p": 0.9799347701033405,
+      "eta2": 2.0992376181232762e-05,
+      "partial_eta2": 2.386554833080616e-05,
+      "n": 31,
+      "flag": ""
+    },
+    {
+      "model": "Mixed RM ANOVA Song main: drop largest |z| on CortChange",
+      "F": 1.1678442494538983,
+      "p": 0.28845591148741484,
+      "ng2": 0.030803884306126295,
+      "partial_eta2": 0.03746952275900058,
+      "flag": ""
+    },
+    {
+      "model": "\u0394Cort, drop largest |z| on CortChange: Song \u00d7 Infra",
+      "F": 1.870202666645172,
+      "p": 0.18161063343337783,
+      "eta2": 0.05744638015659603,
+      "partial_eta2": 0.05868185672388257,
+      "n": 34,
+      "flag": ""
+    },
+    {
+      "model": "After, drop largest |z| on CortChange: Song \u00d7 Infra",
+      "F": 1.5584743251069682,
+      "p": 0.22154399272694889,
+      "eta2": 0.045910094837804456,
+      "partial_eta2": 0.04938370306029316,
+      "n": 34,
+      "flag": ""
+    },
+    {
+      "model": "Mixed RM ANOVA Song main: drop top-2 |z| on CortChange",
+      "F": 0.2874572047733203,
+      "p": 0.5959436221809153,
+      "ng2": 0.008277986099814472,
+      "partial_eta2": 0.009815027735711725,
+      "flag": ""
+    },
+    {
+      "model": "\u0394Cort, drop top-2 |z| on CortChange: Song \u00d7 Infra",
+      "F": 0.7984348657604868,
+      "p": 0.3789175137380329,
+      "eta2": 0.025902076883226748,
+      "partial_eta2": 0.02679452358344895,
+      "n": 33,
+      "flag": ""
+    },
+    {
+      "model": "After, drop top-2 |z| on CortChange: Song \u00d7 Infra",
+      "F": 0.5080656147393002,
+      "p": 0.481673849089308,
+      "eta2": 0.016359836896715798,
+      "partial_eta2": 0.01721785566606308,
+      "n": 33,
+      "flag": ""
+    },
+    {
+      "model": "Mann-Whitney: \u0394Cort by Song",
+      "U": 107.0,
+      "p": 0.13316846153095285,
+      "n_calm": 17,
+      "n_unset": 18,
+      "flag": ""
+    },
+    {
+      "model": "Mann-Whitney: After by Song",
+      "U": 123.0,
+      "p": 0.33023279299242336,
+      "n_calm": 17,
+      "n_unset": 18,
+      "flag": ""
+    },
+    {
+      "model": "Mann-Whitney: log-change by Song",
+      "U": 118.0,
+      "p": 0.25484095580429567,
+      "n_calm": 17,
+      "n_unset": 18,
+      "flag": ""
+    },
+    {
+      "model": "Mann-Whitney: ratio by Song",
+      "U": 118.0,
+      "p": 0.25484095580429567,
+      "n_calm": 17,
+      "n_unset": 18,
+      "flag": ""
+    },
+    {
+      "model": "One-way Song on \u0394Cort",
+      "F": 3.0325788893770036,
+      "p": 0.0909245645452881,
+      "flag": ""
+    },
+    {
+      "model": "One-way Song on After",
+      "F": 2.19192146688931,
+      "p": 0.14822127533280538,
+      "flag": ""
+    },
+    {
+      "model": "One-way Song on Before",
+      "F": 0.5181225749378976,
+      "p": 0.4767110720456705,
+      "flag": ""
+    },
+    {
+      "model": "Mixed RM Song main, raw cortisol",
+      "F": 1.462293892602363,
+      "p": 0.2357075658129932,
+      "ng2": 0.03541671260845612,
+      "partial_eta2": 0.04504591996610555,
+      "flag": ""
+    },
+    {
+      "model": "Mixed RM Song main, log cortisol",
+      "F": 0.48003646497492625,
+      "p": 0.4935640417201595,
+      "ng2": 0.011343755024976173,
+      "partial_eta2": 0.015248917056021223,
+      "flag": ""
+    },
+    {
+      "model": "Mixed RM Song main, sqrt cortisol",
+      "F": 1.0680919715602473,
+      "p": 0.3093724345841857,
+      "ng2": 0.02601335553864126,
+      "partial_eta2": 0.033307001006093226,
+      "flag": ""
+    }
+  ]
+}

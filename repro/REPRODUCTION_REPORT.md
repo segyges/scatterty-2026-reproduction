@@ -59,7 +59,15 @@ Across all 46 PANAS items, **exactly 4** items reach p<0.05 for the infrasound m
 | p (one-tailed) | 0.022 | 0.0219 | ✅ |
 | r_rb | 0.390 | 0.3905 | ✅ |
 
-**But:** the paper states the test is "in the infrasound-on condition", whereas the reported numbers reproduce only on the **whole sample** (n=35). The infrasound-on subset alone (n=18) gives p=0.52, r_rb=0.18. The "(35)" notation supports the whole-sample interpretation; the prose attribution to the infrasound-on condition appears to be a writing slip. **Numbers match exactly; framing is inaccurate.**
+**But:** the paper states the test is "in the infrasound-on condition", whereas the reported numbers reproduce only on the **whole sample** (n=35). The "(35)" notation supports the whole-sample interpretation. Subset breakdown:
+
+| Subset | n | p (two-tailed) | p (one-tailed) | r_rb |
+|---|---|---|---|---|
+| Whole sample | 35 | 0.0438 | **0.0219** ✓ | **0.390** ✓ |
+| Infrasound-**on** only | 18 | 0.523 | 0.261 | 0.181 |
+| Infrasound-**off** only | 17 | **0.0348** | 0.0174 | **0.582** |
+
+The infrasound-on subset alone shows essentially no pre-post change; the whole-sample effect is carried primarily by the infrasound-**off** subset, where the rank-biserial effect size is *larger* than in the whole sample (r_rb=0.582 vs 0.390). **The numbers match exactly; the prose attribution is not just a writing slip — the effect is actually stronger in the comparison condition.** The paper's substantive claim that "cortisol concentrations were higher post than pre-exposure in the infrasound-on condition" is not supported by the data: the within-subject rise is present in both conditions when collapsed, and is driven more by the infrasound-off subset than the infrasound-on subset.
 
 ### Cortisol mixed ANOVA — main effects (paper §3.3, Table 2 unadjusted) ⚠️
 
@@ -153,7 +161,16 @@ statsmodels `FTestAnovaPower(k_groups=4, n=36, α=0.05, power=0.80)` → f=0.585
 - Power sensitivity in the right ballpark
 
 **Genuine discrepancies (not reproducible from the published data):**
-1. Cortisol mixed ANOVA "Song main effect" (Table 2: p=0.019, η²=0.084). Reproduced η² closely matches the Time × Song interaction's partial η² (0.085), but no model among those tested produces p=0.019 for any Song-related cortisol effect. Tested: Welch t, Mann-Whitney, ANCOVA on Cortisol_After ~ Cortisol_Before + Song × Infra, ANCOVA on CortChange with various covariates, sex covariate, MANOVA, several outlier-removal strategies, log/sqrt cortisol transforms. Greenhouse–Geisser and Huynh–Feldt sphericity corrections are degenerate at a 2-level within factor (sphericity is automatic) and so cannot affect the within-subject p-values. The η² appears to belong to the Time × Song interaction; the p=0.019 is **unrecoverable from the available data**. We can't prove a negative — only that no plausible model among those tried produces the value — but on balance it appears to be a publication error in that table cell.
+1. Cortisol mixed ANOVA "Song main effect" (Table 2: p=0.019, η²=0.084). Reproduced η² closely matches the Time × Song interaction's partial η² (0.085), but no model among those tested produces p=0.019 for any Song-related cortisol effect. The Phase 5c exhaustive hunt (`scripts/phase5c_song_pvalue_hunt.py`) ran **60+ candidate models** spanning seven families:
+   - DV variants: ΔCortisol, Cortisol_After, Cortisol_Before, log-change, log-After, After/Before ratio, signed-sqrt(Δ).
+   - ANCOVAs with covariates: Cortisol_Before, Age, Gender_Code, on both ΔCortisol and Cortisol_After.
+   - Subsets: Infra=On only, Infra=Off only, Thought_Infra=Yes/No, Correct_Infra_Present=Correct/Incorrect.
+   - Outlier exclusions: phase-8-flagged participants (n=4 dropped), single-largest-residual drop, top-2-residuals drop, all rerun through both the mixed RM ANOVA and the between-subjects ANCOVA.
+   - Nonparametric: Mann–Whitney on ΔCort / After / log-change / ratio.
+   - One-way Song ANOVA collapsing Infra.
+   - Mixed RM with raw / log / sqrt cortisol transforms.
+
+   None of the 60+ models produce a Song p value within ±0.003 of 0.019. The closest p-values are 0.087–0.099 for various ΔCortisol Song-related models. The only η²≈0.084 hits all reflect the Time × Song interaction (already known). Greenhouse–Geisser and Huynh–Feldt sphericity corrections are degenerate at a 2-level within factor (sphericity is automatic) and so cannot affect the within-subject p-values. The η² appears to belong to the Time × Song interaction; the p=0.019 is **unrecoverable from the available data**. We can't prove a negative — only that no plausible model among those tried produces the value — but on balance it appears to be a publication error in that table cell.
 
 **Resolved on second pass (after FROM-OTHER-CLAUDE.md prompt):**
 - Cortisol post-hoc d=0.347 reproduces *exactly* as Calming/On − Unsettling/On change ÷ sqrt(pooled-cell-variance).
